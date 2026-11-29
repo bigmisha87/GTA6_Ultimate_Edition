@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0a0910">
-<title>טיפים וטריקים | GTA VI · 86 טיפים שימושיים</title>
-<meta name="description" content="77 טיפים וטריקים שימושיים ל-GTA VI: בריחה מהמשטרה, שוד, כסף ושלל, כושר, Focus, נשק, רכבים ונסיעות. עם כפתורי PlayStation ו-Xbox, וסימון של מה שכבר ניסית.">
+<title>טיפים וטריקים | GTA VI · 97 טיפים שימושיים</title>
+<meta name="description" content="97 טיפים וטריקים שימושיים ל-GTA VI: בריחה מהמשטרה, שוד, כסף ושלל, כושר, Focus, נשק, רכבים ונסיעות. עם כפתורי PlayStation ו-Xbox, וסימון של מה שכבר ניסית.">
 <script>
 // Dark is the default. Light only when the viewer chose it before.
 try{if(localStorage.getItem('gta6-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}
@@ -246,6 +246,12 @@ body:not([data-platform="both"]) .ikpair .slash{display:none}
 .tlist{margin:0;padding-inline-start:var(--s-5);font-size:var(--fs-7);color:var(--ink-2);line-height:1.7;display:grid;gap:2px}
 .tlist li::marker{color:var(--accent)}
 .also{margin:0;font-size:var(--fs-8);color:var(--muted)}
+.tip-body{display:flex;flex-direction:column;gap:var(--s-3)}
+.tip-body[hidden]{display:none}
+.tbody:focus{outline:none}
+.spoil-btn{border:1px dashed var(--cond-line);background:var(--cond-bg);color:var(--cond-ink);border-radius:var(--r-2);padding:var(--s-4);font-size:var(--fs-7);font-weight:800;text-align:center}
+.spoil-btn:hover{filter:brightness(1.1)}
+.spoil-btn[hidden]{display:none}
 .tip h3{margin:0;font-size:var(--fs-4);font-weight:900;line-height:1.25}
 .tbody{margin:0;font-size:var(--fs-7);color:var(--ink-2);line-height:1.7}
 .how{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-2);padding:var(--s-3);font-size:var(--fs-7);line-height:1.75}
@@ -335,9 +341,9 @@ footer p{margin:0 0 var(--s-2);max-width:900px}
 <section class="hero">
   <div class="wrap">
     <div>
-      <div class="over">GTA VI · Tips &amp; tricks · Caspahz · GameSpot · GamingBolt · Vex · NorZZa</div>
-      <h1>טיפים וטריקים<span>86 שימושיים</span></h1>
-      <p class="lead">טיפים קצרים מחמישה סרטונים, שחוסכים זמן, כסף וכוכבי משטרה: איך מורידים את המשטרה מהזנב, איפה מסתתר כסף, איך מתאמנים נכון ואיך ממלאים את ה-Focus מהר. ניסית טיפ? סמן אותו, ואם הוא עבד לך או לא.</p>
+      <div class="over">GTA VI · Tips &amp; tricks · Caspahz · GameSpot · GamingBolt · Vex · NorZZa · IGN</div>
+      <h1>טיפים וטריקים<span>97 שימושיים</span></h1>
+      <p class="lead">טיפים קצרים משישה סרטונים, שחוסכים זמן, כסף וכוכבי משטרה: איך מורידים את המשטרה מהזנב, איפה מסתתר כסף, איך מתאמנים נכון ואיך ממלאים את ה-Focus מהר. ניסית טיפ? סמן אותו, ואם הוא עבד לך או לא.</p>
       <ol class="rules" aria-label="איך משתמשים בעמוד">
         <li><i>1</i><b>קרא את הטיפ</b><small>ואם צריך, צפה ברגע שלו בסרטון</small></li>
         <li><i>2</i><b>נסה במשחק</b><small>הכפתורים לפי השלט שבחרת למעלה</small></li>
@@ -352,7 +358,7 @@ footer p{margin:0 0 var(--s-2);max-width:900px}
     <aside class="mine" aria-label="ההתקדמות שלי">
       <div class="over">My checklist</div>
       <div class="mine-top">
-        <div class="mine-num"><span id="mTried">0</span><small> / <span id="mTotal">86</span></small></div>
+        <div class="mine-num"><span id="mTried">0</span><small> / <span id="mTotal">97</span></small></div>
         <p><b>טיפים שניסית</b>הסימונים נשמרים רק בדפדפן הזה</p>
       </div>
       <div class="bigtrack"><i id="mBar"></i></div>
@@ -360,7 +366,7 @@ footer p{margin:0 0 var(--s-2);max-width:900px}
         <li><span class="dot ok"></span>עבד לי <b id="mOk">0</b></li>
         <li><span class="dot bad"></span>לא עבד לי <b id="mBad">0</b></li>
         <li><span class="dot tried"></span>ניסיתי, בלי תשובה <b id="mPlain">0</b></li>
-        <li><span class="dot"></span>עוד לא ניסיתי <b id="mTodo">86</b></li>
+        <li><span class="dot"></span>עוד לא ניסיתי <b id="mTodo">97</b></li>
       </ul>
       <div class="catprog" id="catProg"></div>
       <div class="mine-foot"><span>לחיצה על נושא מציגה רק אותו</span><button class="linkbtn" type="button" id="resetBtn">איפוס כל הסימונים</button></div>
@@ -398,9 +404,10 @@ footer p{margin:0 0 var(--s-2);max-width:900px}
         <button type="button" data-src="b">GamingBolt</button>
         <button type="button" data-src="v">Vex</button>
         <button type="button" data-src="n">NorZZa</button>
+        <button type="button" data-src="i">IGN</button>
       </div>
       <input class="search" id="q" type="search" placeholder="חיפוש טיפ: מצלמות, כספת, חדר כושר..." aria-label="חיפוש טיפ">
-      <div class="progress" aria-live="polite"><span id="progText">0 / 86 נוסו</span><span class="track"><i id="progBar"></i></span></div>
+      <div class="progress" aria-live="polite"><span id="progText">0 / 97 נוסו</span><span class="track"><i id="progBar"></i></span></div>
     </div>
   </div>
 </div>
@@ -409,7 +416,7 @@ footer p{margin:0 0 var(--s-2);max-width:900px}
 
 <footer>
   <div class="wrap">
-    <p><b>מקור הטיפים:</b> טיפים 1 עד 28 מהסרטון <a class="en" href="https://youtu.be/wJTkZeMKU10" target="_blank" rel="noopener">GTA 6 Tips That Will ACTUALLY Help You</a> של הערוץ <span class="en">Caspahz</span>. טיפים 29 עד 60 מהסרטון <a class="en" href="https://youtu.be/dJDf76QVv70" target="_blank" rel="noopener">GTA 6 - 13 Things I Wish I Knew</a> של <span class="en">GameSpot</span> (19.11.2026), לפי הכתוביות שלו. טיפים 61 עד 68 מבוססים על הכתוביות של <a class="en" href="https://youtu.be/_YF0U8_g7AY" target="_blank" rel="noopener">GTA 6 - 15 BEST Tips and Tricks You’ll Wish You Knew Sooner</a> של <span class="en">GamingBolt</span>. טיפים 69 עד 77 מבוססים על הכתוביות של <a class="en" href="https://youtu.be/ejDHaxx78Zk" target="_blank" rel="noopener">GTA 6 Combat Tips and Tricks to BE UNSTOPPABLE</a> של <span class="en">Vex</span>. טיפים 78 עד 86 מבוססים על הכתוביות של <a class="en" href="https://youtu.be/KRCQyAeQ9W8" target="_blank" rel="noopener">10 MAJOR MISTAKES To Avoid In Grand Theft Auto 6!</a> של <span class="en">NorZZa</span>. כל טיפ מקשר לרגע שלו בסרטון.</p>
+    <p><b>מקור הטיפים:</b> טיפים 1 עד 28 מהסרטון <a class="en" href="https://youtu.be/wJTkZeMKU10" target="_blank" rel="noopener">GTA 6 Tips That Will ACTUALLY Help You</a> של הערוץ <span class="en">Caspahz</span>. טיפים 29 עד 60 מהסרטון <a class="en" href="https://youtu.be/dJDf76QVv70" target="_blank" rel="noopener">GTA 6 - 13 Things I Wish I Knew</a> של <span class="en">GameSpot</span> (19.11.2026), לפי הכתוביות שלו. טיפים 61 עד 68 מבוססים על הכתוביות של <a class="en" href="https://youtu.be/_YF0U8_g7AY" target="_blank" rel="noopener">GTA 6 - 15 BEST Tips and Tricks You’ll Wish You Knew Sooner</a> של <span class="en">GamingBolt</span>. טיפים 69 עד 77 מבוססים על הכתוביות של <a class="en" href="https://youtu.be/ejDHaxx78Zk" target="_blank" rel="noopener">GTA 6 Combat Tips and Tricks to BE UNSTOPPABLE</a> של <span class="en">Vex</span>. טיפים 78 עד 86 מבוססים על הכתוביות של <a class="en" href="https://youtu.be/KRCQyAeQ9W8" target="_blank" rel="noopener">10 MAJOR MISTAKES To Avoid In Grand Theft Auto 6!</a> של <span class="en">NorZZa</span>. טיפים 87 עד 97 מבוססים על הכתוביות של <a class="en" href="https://youtu.be/I7mNZv36mrQ" target="_blank" rel="noopener">GTA 6: 11 Things You Didn't Know You Could Do</a> של <span class="en">IGN</span> (29.11.2026). כל טיפ מקשר לרגע שלו בסרטון. טיפ עם ספוילר לסיפור מוסתר עד שלוחצים עליו.</p>
     <p>הטיפים עוד לא נבדקו מול מדריכים כתובים, ולכן ייתכן שחלקם לא מדויקים. הכפתור של Focus מופיע בסרטון של GameSpot; הכפתורים של מחסה וכיוון נלקחו ממדריך התנועות באתר. הפריסה היא ברירת המחדל של המשחק; אם שינית פריסת שליטה, הכפתורים אצלך יהיו אחרים.</p>
     <p>פרויקט מעריצים עצמאי, ללא קשר ל-Rockstar Games. הסימונים של "ניסיתי" נשמרים רק בדפדפן הזה. עודכן לאחרונה: 28.11.2026.</p>
   </div>
@@ -423,7 +430,8 @@ const VIDS={
  g:{id:'dJDf76QVv70',name:'GameSpot',title:'GTA 6 - 13 Things I Wish I Knew',date:'19.11.2026'},
  b:{id:'_YF0U8_g7AY',name:'GamingBolt',title:'GTA 6 - 15 BEST Tips and Tricks You\'ll Wish You Knew Sooner'},
  v:{id:'ejDHaxx78Zk',name:'Vex',title:'GTA 6 Combat Tips and Tricks to BE UNSTOPPABLE'},
- n:{id:'KRCQyAeQ9W8',name:'NorZZa',title:'10 MAJOR MISTAKES To Avoid In Grand Theft Auto 6!'}
+ n:{id:'KRCQyAeQ9W8',name:'NorZZa',title:'10 MAJOR MISTAKES To Avoid In Grand Theft Auto 6!'},
+ i:{id:'I7mNZv36mrQ',name:'IGN',title:"GTA 6: 11 Things You Didn't Know You Could Do",date:'29.11.2026'}
 };
 const CATS=[
  {id:'police',he:'משטרה ובריחה',en:'Police & escape',p:'איך מורידים את רמת הזיהוי, ואיך יודעים לאן לברוח.'},
@@ -433,9 +441,10 @@ const CATS=[
  {id:'focus',he:'Focus',en:'Focus',p:'מה הוא מראה, איך ממלאים אותו מהר, ואיך משפרים אותו לתמיד.'},
  {id:'guns',he:'נשק וכיוון',en:'Guns & aiming',p:'קיצורים שחוסכים שניות בקרב יריות, ואיך לא להרוג כשלא צריך.'},
  {id:'drive',he:'רכבים, שותפים וכיף',en:'Cars & the duo',p:'גניבת רכבים, עבודה עם הדמות השנייה, וקפיצות למים.'},
- {id:'travel',he:'התניידות, טלפון ושמירה',en:'Getting around & saving',p:'איך מגיעים מהר לכל מקום, מה עושים כשלא יודעים מה הלאה, ולמה לשמור ידנית.'}
+ {id:'travel',he:'התניידות, סיור ושמירה',en:'Getting around & exploring',p:'איך מגיעים מהר לכל מקום, מה שווה לחפש בעולם, ולמה לשמור ידנית.'}
 ];
-// n = number on the page (1-28: Caspahz's list, 29-60: GameSpot's 13 sections), v = video (c / g), t = second in that video.
+// n = number on the page (1-28 Caspahz, 29-60 GameSpot, 61-68 GamingBolt, 69-77 Vex, 78-86 NorZZa, 87-97 IGN), v = video key in VIDS, t = second in that video.
+// spoiler = story point; the card stays covered until the reader asks to see it.
 // Text tokens: {sq} {x} {o} {tri} {L1} {L2} {R1} {R2} {L3} {R3} = buttons, {du} {dl} {dr} = D-pad, {#9} = link to tip 9.
 // also = the same idea shows up in the other video too.
 const TIPS=[
@@ -572,7 +581,8 @@ const TIPS=[
   see:['t103','לקצר נסיעה במונית מיד ליעד']},
  {n:37,v:'g',t:293,c:'travel',h:'אוטובוס ורכבת',
   p:'יש עשרות תחנות אוטובוס ורכבת. נסיעה בהן היא קפיצה מהירה כמעט לכל מקום ברשת. בתוך Vice City הרשת הכי נוחה, ויש רכבת שחוצה את כל המדינה.',
-  how:'לך לתחנה וחכה. האוטובוסים והרכבות נוסעים לפי לוח זמנים.'},
+  how:'לך לתחנה וחכה. האוטובוסים והרכבות נוסעים לפי לוח זמנים.',
+  also:[90,91]},
  {n:38,v:'g',t:315,c:'travel',h:'החלפת דמות היא הנסיעה הכי זולה',
   p:'הדמות שאתה לא משחק בה נמצאת בדרך כלל ליד בית המסתור. אם הגעת רחוק עם ג׳ייסון, פשוט עבור ללוסיה במקום לנהוג חזרה.',
   see:['t090','להחליף דמות בלי להיכנס לתפריט מלא']},
@@ -689,7 +699,7 @@ const TIPS=[
   how:'הכן ציוד לכל דמות דרך תא המטען של רכב שבבעלותך, והחלף ביניהן לפי המצב בקרב.'},
  {n:72,v:'v',t:289,c:'guns',h:'להעביר נשק בין השותפים',
   p:'Vex מדגים העברת נשק בין הדמויות גם בזמן קרב. אם הדמות עם הנשק הרצוי פצועה, הוא מציע להעביר את הנשק לשותף.',
-  note:'הסרטון טוען שהשותף הנשלט בידי המחשב לא יכול למות בקרב; לא אימתנו זאת ואין להסתמך על כך.'},
+  note:'הסרטון טוען שהשותף הנשלט בידי המחשב לא יכול למות בקרב. גם IGN בדקו ומצאו שמחוץ למשימות הוא לא מת ({#97}).'},
  {n:73,v:'v',t:501,c:'drive',h:'לפתוח שער מתוך הרכב',
   p:'הסרטון מציג ירי על כפתור של שער מתוך רכב כדי לפתוח אותו במהלך נסיעה.',
   how:'כשאתה מתקרב לשער, חפש את כפתור ההפעלה לפני שאתה מחליט לעצור או לירות.',
@@ -746,7 +756,44 @@ const TIPS=[
  {n:86,v:'n',t:90,c:'drive',h:'להתחיל את Mud Club בפרק 2',
   p:'לפי NorZZa, מי שלא מתחיל את פעילות Mud Club בפרק 2 עשוי להמתין עד שהיא תחזור בהמשך פרק 3.',
   how:'אם הפעילות מעניינת אותך, בדוק אם היא זמינה לפני המעבר לפרק הבא.',
-  note:'העיתוי מבוסס על דיווח היוצר ולא אומת במשחק.'}
+  note:'העיתוי מבוסס על דיווח היוצר ולא אומת במשחק.'},
+ /* ---- IGN: 11 Things You Didn't Know You Could Do ---- */
+ {n:87,v:'i',t:21,c:'travel',h:'לאילו בניינים אפשר להיכנס',
+  p:'יש במשחק יותר מ-1,500 מבנים שאפשר להיכנס אליהם, מחנויות ומוסכים ועד מערות נסתרות. בסרטון מראים, למשל, מפעל חלב עם כסף ומערה מוצפת עם רסיסי מטאוריט.',
+  how:'פתח את המפה והתקרב עד הסוף. בניינים בכחול כהה הם בניינים שאפשר להיכנס אליהם.'},
+ {n:88,v:'i',t:66,c:'police',h:'להרים גשר נפתח באמצע מרדף',
+  p:'ליד גשרים נפתחים יש חדר בקרה עם שומר. לוח הבקרה שבפנים מרים את הגשר, מוריד אותו או פותח אותו לגמרי.',
+  how:'נטרל את השומר, היכנס לחדר הבקרה והשתמש בלוח. דרך טובה לנתק מרדף משטרה עם הרבה כוכבים, או סתם לעשות פקק.'},
+ {n:89,v:'i',t:112,c:'drive',h:'להיכנס לרכב מאחור, ולהתחבא בקרוואן',
+  p:'לראשונה בסדרה, אפשר להיכנס פנימה כמעט לכל רכב גדול:',
+  list:['בקרב יריות ליד טנדר: פתח את הדלת האחורית וקפוץ פנימה, במקום לרוץ חשוף לדלת של הנהג.','אחרי סדרת שודים: התחבא בתוך קרוואן עד שהמשטרה תירגע.']},
+ {n:90,v:'i',t:147,c:'travel',h:'לנסוע באוטובוס',
+  p:'לכל תחנת אוטובוס יש לוח זמנים ומסלול משלה. נסיעה עולה 3 דולר, ואפשר להסתובב בתוך האוטובוס ולדבר עם הנוסעים.',
+  how:'בזמן הנסיעה, {tri} תופס במוט אחיזה.',
+  note:'הנהגים ממהרים לעמוד בלוח הזמנים, אז כדאי להחזיק חזק.',
+  also:[37]},
+ {n:91,v:'i',t:190,c:'travel',h:'להסתובב ברכבת',
+  p:'הרכבות של לאונידה הן עוד דרך לנסוע, ואפשר ללכת בחופשיות בין הקרונות. למשל, נסיעה עם נוף עד Port Gellhorn.',
+  also:[37]},
+ {n:92,v:'i',t:214,c:'travel',h:'טרמפ חינם על רכבת',
+  p:'כדי לחסוך את מחיר הכרטיס, אפשר לקפוץ על המצמד של רכבת בתנועה, מאחור או מקדימה, וליהנות מהנוף.',
+  note:'התזמון חשוב. קפיצה ברגע הלא נכון נגמרת רע.'},
+ {n:93,v:'i',t:262,c:'money',h:'לשדוד רכבת משא',
+  p:'קל לחשוב שרכבות המשא הן רק חלק מהנוף. מי שעולה עליהן מוצא ארגזים שאפשר לשבור, עם תחמושת ולפעמים עוד דברים.',
+  how:'עלה על רכבת משא ושבור את הארגזים.'},
+ {n:94,v:'i',t:292,c:'travel',h:'לחזור ל-Key Lento אחרי פרק 1',spoiler:'סוף פרק 1',
+  p:'בתחילת פרק 2 הבית של ג׳ייסון הוא ערימה של הריסות. המשחק מזהיר לא לחזור לשם, אבל שום דבר לא עוצר אותך.',
+  list:['המשטרה מסיירת ליד הבית. התגנב בלי שיראו אותך.','מצא את המחבוא הנסתר: יש בו כסף לשעת חירום ותמונות אישיות.','מאחור, ליד המדרגות, מחכה Dolores, הנחש של ג׳ייסון, עם ביצים.']},
+ {n:95,v:'i',t:353,c:'guns',h:'האקדח של לוסיה מהפתיחה',
+  p:'האקדח שלוסיה זרקה אחרי השוד הכושל בפתיחת המשחק עדיין נמצא ב-Vice City, ואפשר להוסיף אותו לנשקים שלך לתמיד.',
+  how:'לך ל-Little Cuba, ליד Rosita\'s Cuban Cafe, לחנות ההלוואות מהפתיחה. עלה לגג שלידה: האקדח מוחבא בתוך מזגן.'},
+ {n:96,v:'i',t:396,c:'guns',h:'להשוות נשקים לפני שמחליפים',
+  p:'לכל נשק יש נתונים של עוצמה, דיוק, שליטה וטווח, והם משתנים לפי השיפורים שעשית בו.',
+  seq:[{type:'cond',t:'עם נשק ביד, ליד נשק מאותו סוג'},{type:'then'},{k:'L1',m:'hold',c:'השוואה'}],
+  how:'ההשוואה מופיעה בפינה הימנית התחתונה של המסך.'},
+ {n:97,v:'i',t:430,c:'drive',h:'השותף לא מת מחוץ למשימות',
+  p:'מחוץ למשימות, הדמות השנייה לא יכולה למות. ב-IGN בדקו את זה: לוסיה ספגה שעה שלמה של יריות משטרה.',
+  also:[72]}
 ];
 const FOCUS_TEXT='מד מיוחד של הדמות. מפעילים אותו בלחיצה על שני הסטיקים יחד ({L3} + {R3}). עם נשק ביד הוא מאט את הזמן כדי לכוון, ומחוץ לקרב אפשר להשאיר אותו פתוח כמה שרוצים. {N} מהטיפים כאן קשורים אליו:';
 const FOCUS_COLS=[
@@ -822,6 +869,7 @@ try{const v=JSON.parse(localStorage.getItem(STORE)||'{}');if(v&&typeof v==='obje
 const save=()=>{try{localStorage.setItem(STORE,JSON.stringify(marks))}catch(e){}};
 const markOf=n=>marks[n]||'';
 let fCat='all',fSt='all',fSrc='all',fQ='';
+const revealed=new Set(); // spoiler cards opened on this visit
 const PLATFORM_KEY='gta6-field-guide-controller-mode'; // shared with the moves guide and the combat page
 let platform='ps';
 function getPlatform(){
@@ -852,16 +900,20 @@ function tipHTML(x){
   const eds=x.ed?'<div class="eds"><div class="ed"><b>3 שימושים</b>מהדורה רגילה</div><div class="ed ult"><b>5 שימושים</b>מהדורת <span class="en">Ultimate</span></div></div>':'';
   const see=x.see?`<a class="see" data-fg="${x.see[0]}" href="${fgHref(x.see[0],platform)}">במדריך התנועות: ${esc(x.see[1])}</a>`:'';
   const list=x.list?`<ul class="tlist">${x.list.map(li=>`<li>${fill(li)}</li>`).join('')}</ul>`:'';
-  const also=x.also?`<p class="also">${fill('אותו רעיון גם בסרטון השני: '+x.also.map(n=>`{#${n}}`).join(', '))}</p>`:'';
+  const also=x.also?`<p class="also">${fill('אותו רעיון גם בסרטון אחר: '+x.also.map(n=>`{#${n}}`).join(', '))}</p>`:'';
   const vid=VIDS[x.v];
+  const hide=x.spoiler&&!revealed.has(x.n);
+  const cover=x.spoiler?`<button type="button" class="spoil-btn" data-reveal="${x.n}" ${hide?'':'hidden'}>יש כאן ספוילר ל${esc(x.spoiler)}. להציג את הטיפ?</button>`:'';
   return `<article class="tip${s?' is-tried':''}${s==='bad'?' is-bad':''}" id="t${x.n}">
   <div class="tip-top"><span class="tnum" aria-hidden="true">${String(x.n).padStart(2,'0')}</span><span class="src src-${x.v}">${vid.name}</span><span class="tstate${s==='bad'?' bad':''}" ${s?'':'hidden'}>${s?STATE_TAG[s]:''}</span></div>
   <h3><span class="sr">טיפ ${x.n}: </span>${esc(x.h)}</h3>
+  ${cover}<div class="tip-body" ${hide?'hidden':''}>
   <p class="tbody">${fill(x.p)}</p>${list}${eds}
   ${x.seq?`<div class="inputs">${inputsHTML(x.seq)}</div>`:''}
   ${x.how?`<div class="how"><span class="lbl">איך עושים את זה</span>${fill(x.how)}</div>`:''}
   ${x.note?`<p class="tnote">${fill(x.note)}</p>`:''}
   ${also}${see}
+  </div>
   <div class="tactions">
     <button type="button" class="try" data-try="${x.n}" aria-pressed="${!!s}"><span class="box" aria-hidden="true"></span>ניסיתי</button>
     <span class="res" role="group" aria-label="איך הלך בטיפ ${x.n}?"><span class="res-q">איך הלך?</span><button type="button" data-res="ok" data-n="${x.n}" aria-pressed="${s==='ok'}">עבד</button><button type="button" data-res="bad" data-n="${x.n}" aria-pressed="${s==='bad'}">לא עבד</button></span>
@@ -961,6 +1013,7 @@ document.addEventListener('click',e=>{
   if(t.dataset.cat){fCat=t.dataset.cat;renderAll();if(t.dataset.jump)document.getElementById('tips').scrollIntoView({behavior:'smooth'});return}
   if(t.dataset.st){setStatus(t.dataset.st);renderChapters();return}
   if(t.dataset.src){setSource(t.dataset.src);renderChapters();return}
+  if(t.dataset.reveal){const n=+t.dataset.reveal;revealed.add(n);const card=document.getElementById('t'+n);if(card){card.querySelector('.tip-body').hidden=false;t.hidden=true;const h=card.querySelector('.tip-body .tbody');if(h){h.setAttribute('tabindex','-1');h.focus()}}return}
   if(t.id==='todoBtn'){fCat='all';setStatus('todo');renderAll();document.getElementById('tips').scrollIntoView({behavior:'smooth'});return}
   if(t.id==='clearF'){clearFilters();return}
   if(t.id==='resetBtn'){
