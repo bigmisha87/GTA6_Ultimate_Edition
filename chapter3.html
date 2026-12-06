@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0910">
+<title>CHAPTER 3 | GTA VI · מה לעשות לפני The Cartel Heist</title>
+<meta name="description" content="28 טיפים לפרק 3 של GTA VI, לפי הסדר של הסרטון: מוסך סודי בחינם, משימות צד שנעלמות, קונים טובים לשלל, Snap Gun, Key Cloner, נשקים מיוחדים ושדרוגים קבועים. עם צילומי מסך וסימון של מה שכבר עשית.">
+<script>
+// Dark is the default. Light only when the viewer chose it before.
+try{if(localStorage.getItem('gta6-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&family=Barlow+Condensed:wght@800;900&display=swap" rel="stylesheet">
+<style>
+/* ============ DESIGN SYSTEM (same tokens as combat.html and tips.html) ============ */
+:root{
+  color-scheme:dark;
+  /* colour */
+  --bg:#0a0910; --bg-glow-1:#4a1636; --bg-glow-2:#0f3a44;
+  --surface:#15121d; --surface-2:#1d1928; --surface-3:#262036;
+  --line:#2f2840; --line-2:#433a5a;
+  --ink:#f5f0fb; --ink-2:#d2c8df; --muted:#9e93b0;
+  --accent:#ff4f9a; --accent-2:#ff86b9; --on-accent:#22050f;
+  --teal:#38e1cf; --sun:#ffb454; --violet:#ad8fff; --danger:#ff5b5b;
+  --on-teal:#032521; --on-sun:#2a1500; /* text on a teal or amber badge */
+  --cond-ink:#ffd36b; --cond-bg:#2b2412; --cond-line:#7d6326;
+  --chip:#221d2e; --chip-line:#3a3150;
+  --sticky:#0a0910ec;
+  /* controller buttons are "physical objects": they keep their own colours in both themes */
+  --key-face:#1c1827; --key-rim:#4b4163; --key-ink:#f7f2ff; --key-shadow:#00000080;
+  --ps-x:#93b4ff; --ps-o:#ff7d7d; --ps-sq:#f29be2; --ps-tri:#4fdcae;
+  --xb-a:#5fd068; --xb-b:#ff6b5e; --xb-x:#5a9bff; --xb-y:#ffd23f;
+  --dpad-on:#7cefe2;
+  --ps-brand:#0070d1; --xb-brand:#107c10; /* logo badges: brand colours, same in both themes */
+  /* type */
+  --font:'Heebo','Segoe UI',Arial,sans-serif;
+  --font-display:'Barlow Condensed','Heebo','Segoe UI',Arial,sans-serif;
+  --fs-1:clamp(52px,7.4vw,104px);  /* hero title + big progress number (display, never under 36px) */
+  --fs-2:clamp(40px,4vw,56px);     /* tip + chapter numbers (display) */
+  --fs-3:clamp(24px,2.4vw,32px);   /* section titles */
+  --fs-4:21px;                     /* card titles */
+  --fs-5:18px;                     /* lead text, big key letters */
+  --fs-6:16px;                     /* body */
+  --fs-7:14px;                     /* secondary text */
+  --fs-8:12.5px;                   /* labels, chips, captions */
+  --fs-9:11px;                     /* overlines, tiny meta */
+  /* shape + space */
+  --r-1:8px; --r-2:14px; --r-3:22px; --r-pill:999px;
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:36px; --s-7:56px;
+  --shadow:0 20px 60px #0000006b;
+  --wrap:1320px;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#f5f1ea; --bg-glow-1:#ffd6e8; --bg-glow-2:#cdeff0;
+  --surface:#ffffff; --surface-2:#f8f4fb; --surface-3:#efe8f5;
+  --line:#e3dbea; --line-2:#cfc3dc;
+  --ink:#1b1424; --ink-2:#3d3249; --muted:#6c6079;
+  --accent:#d81f6e; --accent-2:#b0185a; --on-accent:#ffffff;
+  --teal:#0d8f83; --sun:#b85f00; --violet:#6a45d8; --danger:#c62828;
+  --on-teal:#ffffff; --on-sun:#ffffff;
+  --cond-ink:#7a4f00; --cond-bg:#fff3d1; --cond-line:#e2b85a;
+  --chip:#f1ebf6; --chip-line:#d9cfe4;
+  --sticky:#f5f1eaee;
+  --shadow:0 18px 50px #3a1f4a1f;
+}
+
+/* ============ BASE ============ */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:
+  radial-gradient(900px 520px at 100% -8%,var(--bg-glow-1),transparent 70%),
+  radial-gradient(760px 520px at -6% 22%,var(--bg-glow-2),transparent 70%),var(--bg);
+  color:var(--ink);font-family:var(--font);font-size:var(--fs-6);line-height:1.65}
+a{color:var(--teal)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--wrap),calc(100% - 40px));margin-inline:auto}
+.en{direction:ltr;unicode-bidi:isolate}
+
+/* ============ TOP BAR ============ */
+.topbar{border-bottom:1px solid var(--line);background:var(--surface)}
+.topbar .wrap{display:flex;align-items:center;gap:var(--s-4);padding:var(--s-3) 0;flex-wrap:wrap}
+.brand{font-weight:900;font-size:var(--fs-6);white-space:nowrap;text-decoration:none;color:var(--ink)}
+.brand b{color:var(--accent)}
+.cats{display:flex;gap:var(--s-1);flex-wrap:wrap;flex:1}
+.cats a{white-space:nowrap;font-size:var(--fs-7);font-weight:700;color:var(--ink-2);text-decoration:none;padding:7px 12px;border-radius:var(--r-pill);border:1px solid transparent}
+.cats a:hover{background:var(--surface-3)}
+.cats a[aria-current]{background:var(--accent);color:var(--on-accent)}
+.theme-btn{display:grid;place-items:center;width:40px;height:40px;border-radius:var(--r-pill);border:1px solid var(--line-2);background:var(--surface-2)}
+.theme-btn svg{width:20px;height:20px}
+.theme-btn .sun{display:none}
+:root[data-theme="light"] .theme-btn .sun{display:block}
+:root[data-theme="light"] .theme-btn .moon{display:none}
+
+/* ============ HERO ============ */
+.hero{padding:var(--s-7) 0 var(--s-5)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--s-6);align-items:center}
+.over{font-size:var(--fs-9);font-weight:800;letter-spacing:.22em;color:var(--teal);direction:ltr;text-align:right;text-transform:uppercase}
+.hero h1{font-family:var(--font-display);font-weight:900;font-size:var(--fs-1);line-height:.92;margin:var(--s-3) 0 var(--s-4);letter-spacing:-.01em;direction:ltr;text-align:right}
+.hero h1 span{display:block;color:var(--accent);direction:rtl}
+.lead{font-size:var(--fs-5);color:var(--ink-2);max-width:640px;margin:0 0 var(--s-4)}
+.ponr{display:flex;gap:var(--s-3);align-items:flex-start;max-width:640px;margin:0 0 var(--s-5);padding:var(--s-3) var(--s-4);border-radius:var(--r-2);background:var(--cond-bg);border:1px dashed var(--cond-line);color:var(--cond-ink);font-size:var(--fs-7);line-height:1.6}
+.ponr b{display:block;font-size:var(--fs-6)}
+.ponr i{font-style:normal;font-size:var(--fs-4);line-height:1}
+.hero-cta{display:flex;gap:var(--s-2);flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:var(--r-pill);padding:11px 20px;font-weight:800;font-size:var(--fs-7);text-decoration:none;border:1px solid var(--line-2);background:var(--surface-2);color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{filter:brightness(1.08)}
+
+/* my checklist panel */
+.mine{background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-3);padding:var(--s-5);box-shadow:var(--shadow)}
+.mine-top{display:flex;align-items:flex-end;gap:var(--s-4);flex-wrap:wrap}
+.mine-num{font-family:var(--font-display);font-weight:900;font-size:var(--fs-1);line-height:.85;direction:ltr;unicode-bidi:isolate}
+.mine-num small{font-size:.5em;color:var(--muted)}
+.mine-top p{margin:0 0 6px;font-size:var(--fs-7);color:var(--ink-2)}
+.mine-top p b{display:block;font-size:var(--fs-6);color:var(--ink)}
+.bigtrack{height:10px;border-radius:10px;background:var(--line-2);overflow:hidden;margin:var(--s-4) 0}
+.bigtrack i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--accent));transition:width .35s}
+.tally{display:flex;gap:var(--s-2);flex-wrap:wrap;margin:0 0 var(--s-3);padding:0;list-style:none}
+.tally li{display:inline-flex;align-items:center;gap:6px;font-size:var(--fs-8);font-weight:700;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-pill);padding:4px 12px}
+.tally b{color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--line-2)}
+.dot.ok{background:var(--teal)} .dot.miss{background:var(--sun)}
+.secprog{display:grid;gap:2px}
+.sp{display:grid;grid-template-columns:minmax(0,1fr) 90px 44px;gap:var(--s-3);align-items:center;padding:5px 8px;border-radius:var(--r-1);font-size:var(--fs-8);font-weight:700;color:var(--ink-2);text-decoration:none}
+.sp:hover{background:var(--surface-2)}
+.sp .tr{height:6px;border-radius:6px;background:var(--line-2);overflow:hidden}
+.sp .tr i{display:block;height:100%;background:var(--teal);transition:width .35s}
+.sp .ct{direction:ltr;text-align:left;color:var(--muted)}
+.sp.full{color:var(--teal)}
+.mine-foot{display:flex;justify-content:space-between;align-items:center;gap:var(--s-3);margin-top:var(--s-3);padding-top:var(--s-3);border-top:1px dashed var(--line);font-size:var(--fs-8);color:var(--muted)}
+.linkbtn{border:0;background:none;padding:0;font-size:var(--fs-8);font-weight:700;color:var(--muted);text-decoration:underline}
+.linkbtn:hover{color:var(--danger)}
+
+/* ============ STICKY FILTERS ============ */
+.filters{position:sticky;top:0;z-index:30;background:var(--sticky);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.filters .wrap{padding:var(--s-3) 0;display:flex;gap:var(--s-2);align-items:center;flex-wrap:wrap}
+.seg{display:inline-flex;max-width:100%;overflow-x:auto;border:1px solid var(--chip-line);background:var(--chip);border-radius:var(--r-pill);padding:3px}
+.seg button{border:0;background:none;border-radius:var(--r-pill);padding:5px 12px;font-size:var(--fs-8);font-weight:800;color:var(--ink-2);white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px #0000003a}
+:root[data-theme="light"] .seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.search{flex:1 1 200px;min-width:160px;border:1px solid var(--chip-line);background:var(--surface);border-radius:var(--r-pill);padding:8px 14px;font-size:var(--fs-7);color:var(--ink)}
+.search::placeholder{color:var(--muted)}
+.progress{display:flex;align-items:center;gap:8px;font-size:var(--fs-8);font-weight:800;color:var(--ink-2);white-space:nowrap;margin-inline-start:auto}
+.progress .track{width:110px;height:7px;border-radius:7px;background:var(--line-2);overflow:hidden}
+.progress .track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--accent));transition:width .3s}
+
+/* ============ SECTIONS + TIP CARDS ============ */
+.chapter{padding:var(--s-6) 0 var(--s-2)}
+.ch-head{display:grid;grid-template-columns:auto 1fr;gap:var(--s-4);align-items:center;margin-bottom:var(--s-4)}
+.ch-num{font-family:var(--font-display);font-weight:900;font-size:var(--fs-2);line-height:.9;color:transparent;-webkit-text-stroke:2px var(--accent);direction:ltr}
+.ch-head h2{margin:0;font-size:var(--fs-3);font-weight:900;line-height:1.2}
+.ch-head p{margin:4px 0 0;color:var(--ink-2);font-size:var(--fs-7);max-width:780px}
+.ch-head .yt{margin:0}
+.ch-head .cnt{font-size:var(--fs-7);color:var(--muted);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:var(--s-4)}
+.tip{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-3);overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
+.tip:hover{border-color:var(--line-2)}
+.tip.is-done{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+.tip.flash{animation:flashTip 1.4s ease}
+@keyframes flashTip{0%,40%{box-shadow:0 0 0 4px var(--accent)}100%{box-shadow:none}}
+
+/* screenshots: a photo is a "physical object", it keeps its own colours */
+.shot{position:relative;aspect-ratio:16/9;background:#0b0a10;overflow:hidden}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.shot .cap{position:absolute;inset:auto 0 0 0;padding:22px 14px 9px;background:linear-gradient(transparent,#000000d9);color:#fff;font-size:var(--fs-8);font-weight:700;line-height:1.45;pointer-events:none}
+.shot .cap b{color:#ffd36b;direction:ltr;unicode-bidi:isolate;margin-left:8px} /* physical side: the number is LTR inside an RTL caption */
+.shot .count{position:absolute;top:10px;left:10px;background:#000000b3;color:#fff;border-radius:var(--r-pill);padding:2px 9px;font-size:var(--fs-9);font-weight:800;direction:ltr;pointer-events:none}
+.thumbs{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px 0}
+.thumbs button{flex:none;width:64px;aspect-ratio:16/9;padding:0;border-radius:6px;overflow:hidden;border:2px solid transparent;background:#0b0a10;opacity:.65}
+.thumbs button img{display:block;width:100%;height:100%;object-fit:cover}
+.thumbs button[aria-pressed="true"]{border-color:var(--accent);opacity:1}
+.thumbs button:hover{opacity:1}
+
+.tip-in{padding:var(--s-4) var(--s-5);display:flex;flex-direction:column;gap:var(--s-3);flex:1}
+.tip-top{display:flex;align-items:center;gap:var(--s-3);flex-wrap:wrap}
+.tnum{font-family:var(--font-display);font-weight:900;font-size:var(--fs-2);line-height:.9;color:transparent;-webkit-text-stroke:2px var(--accent);direction:ltr}
+.tip.is-done .tnum{-webkit-text-stroke-color:var(--teal)}
+.tag{font-size:var(--fs-9);font-weight:900;padding:3px 10px;border-radius:var(--r-pill);white-space:nowrap}
+.tag.miss{background:var(--sun);color:var(--on-sun)}
+.tag.now{background:var(--chip);color:var(--ink-2);border:1px solid var(--chip-line)}
+.tag.must{background:var(--accent);color:var(--on-accent)}
+.tip h3{margin:0;font-size:var(--fs-4);font-weight:900;line-height:1.25}
+.tbody{margin:0;font-size:var(--fs-7);color:var(--ink-2);line-height:1.75}
+.how{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-2);padding:var(--s-3) var(--s-4)}
+.lbl{display:block;font-size:var(--fs-9);font-weight:900;color:var(--teal);letter-spacing:.04em;margin-bottom:4px}
+.steps{margin:0;padding-inline-start:var(--s-5);font-size:var(--fs-7);color:var(--ink-2);line-height:1.7;display:grid;gap:4px}
+.steps li::marker{color:var(--accent);font-weight:900}
+.reward{margin:0;font-size:var(--fs-7);line-height:1.65;color:var(--ink);background:color-mix(in srgb,var(--teal) 10%,var(--surface-2));border:1px solid color-mix(in srgb,var(--teal) 45%,var(--line));border-radius:var(--r-2);padding:var(--s-2) var(--s-3)}
+.reward b{color:var(--teal)}
+.tnote{margin:0;font-size:var(--fs-8);line-height:1.6;color:var(--cond-ink);background:var(--cond-bg);border:1px dashed var(--cond-line);border-radius:var(--r-1);padding:6px 10px}
+.code{font-family:var(--font-display);font-weight:900;font-size:var(--fs-5);letter-spacing:.08em;direction:ltr;unicode-bidi:isolate;background:var(--key-face);color:var(--key-ink);border:1px solid var(--key-rim);border-radius:6px;padding:0 7px}
+.spoil-btn{border:1px dashed var(--cond-line);background:var(--cond-bg);color:var(--cond-ink);border-radius:var(--r-2);padding:var(--s-3);font-size:var(--fs-8);font-weight:800;text-align:center}
+.spoil-btn:hover{filter:brightness(1.1)}
+.spoil-btn[hidden],.spoil-txt[hidden]{display:none}
+.tactions{margin-top:auto;display:flex;gap:var(--s-2);align-items:center;flex-wrap:wrap;padding-top:var(--s-3);border-top:1px solid var(--line)}
+.try{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);background:var(--surface-2);border-radius:var(--r-pill);padding:6px 14px 6px 12px;font-size:var(--fs-8);font-weight:900;color:var(--ink)}
+.try .box{width:16px;height:16px;border-radius:5px;border:2px solid var(--muted);display:grid;place-items:center}
+.try[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:var(--on-teal)}
+.try[aria-pressed="true"] .box{border-color:var(--on-teal);background:var(--on-teal)}
+.try[aria-pressed="true"] .box::after{content:'';width:8px;height:4px;border:solid var(--teal);border-width:0 0 2px 2px;transform:translateY(-1px) rotate(-45deg)}
+.yt{margin-inline-start:auto;font-size:var(--fs-8);font-weight:700;color:var(--muted);text-decoration:none;white-space:nowrap}
+.yt:hover{color:var(--teal)}
+.empty{padding:var(--s-6);text-align:center;color:var(--muted)}
+
+/* final checklist */
+.final{margin-top:var(--s-6);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-3);padding:var(--s-5);box-shadow:var(--shadow)}
+.final h2{margin:4px 0 var(--s-2);font-size:var(--fs-3);font-weight:900;line-height:1.2}
+.final > p{margin:0 0 var(--s-4);color:var(--ink-2);font-size:var(--fs-7)}
+.final ol{margin:0;padding:0;list-style:none;display:grid;gap:var(--s-2);counter-reset:f}
+.final li{counter-increment:f;display:grid;grid-template-columns:auto 1fr;gap:var(--s-3);align-items:start;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-2);padding:var(--s-3) var(--s-4)}
+.final li::before{content:counter(f);display:grid;place-items:center;width:28px;height:28px;border-radius:var(--r-pill);background:var(--accent);color:var(--on-accent);font-weight:900;font-size:var(--fs-8)}
+.final li.ok::before{content:'✓';background:var(--teal);color:var(--on-teal)}
+.final li b{display:block;font-size:var(--fs-6)}
+.final li small{display:block;font-size:var(--fs-8);color:var(--muted);margin-top:2px}
+.final li a{font-weight:800;text-decoration:none;margin-inline-end:8px;white-space:nowrap}
+.final li a:hover{text-decoration:underline}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:80;background:#020205f0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:var(--s-3);padding:var(--s-4)}
+.lb.open{display:flex}
+.lb img{max-width:96vw;max-height:80vh;object-fit:contain;border-radius:var(--r-1)}
+.lb p{margin:0;color:#f2eef8;font-size:var(--fs-7);text-align:center;max-width:900px}
+.lb .lb-bar{display:flex;gap:var(--s-2)}
+.lb button{border:0;background:#ff4f9a;color:#22050f;padding:9px 18px;border-radius:var(--r-pill);font-weight:900;font-size:var(--fs-7)}
+.lb button.ghost{background:#ffffff22;color:#fff}
+
+footer{border-top:1px solid var(--line);margin-top:var(--s-6);padding:var(--s-6) 0 var(--s-7);color:var(--muted);font-size:var(--fs-8);line-height:1.9}
+footer p{margin:0 0 var(--s-2);max-width:900px}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1060px){
+  .hero .wrap{grid-template-columns:1fr}
+  .mine{max-width:640px}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 24px)}
+  .hero{padding-top:var(--s-5)}
+  .grid{grid-template-columns:1fr}
+  .tip-in{padding:var(--s-4)}
+  .sp{grid-template-columns:minmax(0,1fr) 64px 40px}
+  .progress{margin-inline-start:0}
+  .progress .track{width:70px}
+  .cats{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .topbar .wrap{justify-content:space-between}
+  .filters{position:relative}
+  html{scroll-padding-top:12px}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:1ms!important;animation-iteration-count:1!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">GTA VI <b>Ultimate</b></a>
+    <nav class="cats" aria-label="קטגוריות המדריך">
+      <a href="index.html">בונוסי Ultimate</a>
+      <a href="GTA6_Field_Guide/index.html">תנועות ומהלכים</a>
+      <a href="GTA6_Field_Guide/loot.html">רכבים, נשקים וכסף</a>
+      <a href="map.html">מפת לאונידה</a>
+      <a href="combat.html">קרב מגע</a>
+      <a href="tips.html">טיפים וטריקים</a>
+      <a href="chapter3.html" aria-current="page">CHAPTER 3</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="מעבר בין מצב כהה למצב בהיר">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="over">GTA VI · Chapter 3 · Legacy Gaming</div>
+      <h1>CHAPTER 3<span>לפני שסוגרים את הפרק</span></h1>
+      <p class="lead">כל הטיפים מהסרטון, לפי הסדר שלו: מוסך סודי בחינם, משימות צד שנעלמות, קונים שמשלמים יותר על השלל, הכלים החדשים לשוד, נשקים מיוחדים ושדרוגים קבועים. כל טיפ עם צילומי מסך מהסרטון וקישור לרגע שלו.</p>
+      <div class="ponr" role="note"><i aria-hidden="true">⚠</i><div><b>נקודת האל-חזור: The Cartel Heist</b>ברגע שמתחילים את המשימה האחרונה של הפרק, פרק 3 נגמר והדירה ב-Vice City נעלמת. טיפ עם התווית "נעלם אחרי פרק 3" צריך להיעשות לפני כן.</div></div>
+      <div class="hero-cta">
+        <a class="btn primary" href="#s1">לטיפים לפי הסדר</a>
+        <button class="btn" type="button" id="missBtn">רק מה שנעלם</button>
+        <a class="btn" href="#final">הצ'קליסט לפני השוד</a>
+      </div>
+    </div>
+    <aside class="mine" aria-label="ההתקדמות שלי">
+      <div class="over">My chapter 3 checklist</div>
+      <div class="mine-top">
+        <div class="mine-num"><span id="mDone">0</span><small> / <span id="mTotal">28</span></small></div>
+        <p><b>טיפים שעשיתי</b>הסימונים נשמרים רק בדפדפן הזה</p>
+      </div>
+      <div class="bigtrack"><i id="mBar"></i></div>
+      <ul class="tally">
+        <li><span class="dot ok"></span>עשיתי <b id="mOk">0</b></li>
+        <li><span class="dot miss"></span>נעלם ועוד לא עשיתי <b id="mMiss">0</b></li>
+      </ul>
+      <div class="secprog" id="secProg"></div>
+      <div class="mine-foot"><span>לחיצה על נושא קופצת אליו</span><button class="linkbtn" type="button" id="resetBtn">איפוס כל הסימונים</button></div>
+    </aside>
+  </div>
+</section>
+
+<div class="filters">
+  <div class="wrap">
+    <div class="seg" id="seg" role="group" aria-label="סינון הטיפים">
+      <button type="button" data-f="all" aria-pressed="true">הכול</button>
+      <button type="button" data-f="miss">רק מה שנעלם אחרי פרק 3</button>
+      <button type="button" data-f="todo">עוד לא עשיתי</button>
+    </div>
+    <input class="search" id="q" type="search" placeholder="חיפוש: מוסך, Randy, כספומט, Deagle..." aria-label="חיפוש טיפ">
+    <div class="progress" aria-live="polite"><span id="progText">0 / 28 בוצעו</span><span class="track"><i id="progBar"></i></span></div>
+  </div>
+</div>
+
+<main id="sections"></main>
+
+<section class="wrap">
+  <div class="final" id="final">
+    <div class="over">Before The Cartel Heist · 5-point checklist</div>
+    <h2>הצ'קליסט לפני The Cartel Heist</h2>
+    <p>חמש הנקודות שהסרטון מסכם בסוף. נקודה נצבעת בטורקיז כשסימנת את כל הטיפים שלה.</p>
+    <ol id="finalList"></ol>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>מקור:</b> הסרטון <a class="en" href="https://youtu.be/Z15_ZBt8uLs" target="_blank" rel="noopener">GTA 6: Don’t Finish Chapter 3 Without Watching THIS Video</a> של הערוץ <span class="en">Legacy Gaming</span> (04.12.2026). הטיפים נכתבו לפי הכתוביות של הסרטון, באותו סדר, וכל טיפ מקשר לרגע שלו. צילומי המסך לקוחים מהסרטון ושמורים בתיקייה <span class="en">chapter3-assets</span>, כך שהם עובדים גם בלי אינטרנט.</p>
+    <p>הטיפים עוד לא נבדקו מול מדריכים כתובים. סכומי כסף ושמות שלא מופיעים על המסך נכתבו כמו שהם נשמעים בסרטון. טיפ שיש בו פרט מהעלילה מוסתר עד שלוחצים עליו. הסימונים נשמרים רק בדפדפן הזה.</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="צילום מסך בגודל מלא">
+  <img id="lbImg" alt="">
+  <p id="lbCap"></p>
+  <div class="lb-bar">
+    <button class="ghost" type="button" id="lbPrev" aria-label="הצילום הקודם">→ הקודם</button>
+    <button type="button" id="lbClose">סגור ✕</button>
+    <button class="ghost" type="button" id="lbNext" aria-label="הצילום הבא">הבא ←</button>
+  </div>
+</div>
+
+<script>
+const VIDEO='https://youtu.be/Z15_ZBt8uLs';
+const IMG=n=>'chapter3-assets/t'+String(n).padStart(4,'0')+'.webp';
+
+/* sections follow the video's own chapters */
+const SECTIONS=[
+  {id:1,en:'The point of no return',he:'נקודת האל-חזור ושמירה ידנית',t:37,intro:'לא כל מה שבעמוד נעלם כשפרק 3 נגמר. חלק נעלם לתמיד (מסומן בכתום), והשאר הם דברים ששווה לפתוח עכשיו כי הם הופכים את המשך המשחק לקל ורווחי יותר.'},
+  {id:2,en:'The Bayside apartment secret',he:'הסוד בדירה: מוסך בחינם ו-Growler ורוד',t:98,intro:'הדירה של פרק 3 נעלמת בסוף הפרק, ואיתה הרמזים שבתוכה. את זה עושים עכשיו.'},
+  {id:3,en:'Rebuilding Jason · the duo gym · relationship decay',he:'הכושר של ג׳ייסון ומערכת היחסים',t:189,intro:'שני דברים שקטים בפרק 3 שתופסים כמעט את כולם לא מוכנים: הכושר של ג׳ייסון ומד מערכת היחסים.'},
+  {id:4,en:'Missable questlines',he:'משימות צד שאפשר לפספס',t:289,intro:'שתי שרשראות משימות שאפשר לאבד לתמיד אם מתקדמים מהר מדי בסיפור או בוחרים תשובה לא נכונה, ועוד מפגש אקראי ששווה כמעט 40,000$.'},
+  {id:5,en:'New fences · snap gun · heist gear',he:'קונים חדשים לשלל וציוד לשוד',t:451,intro:'איפה מוכרים שלל במחיר טוב, ואיך פותחים את הכלים שהופכים שוד לקל ולשקט: Snap Gun, Dye Pack Jammer ו-Cut-Off Tool.'},
+  {id:6,en:'Key cloner · Randy’s $45K trick · standout rides',he:'Key Cloner, הטריק של Randy ורכבים מיוחדים',t:610,intro:'גניבת רכבים משתנה לגמרי בפרק 3. ככה מרוויחים ממנה הכי הרבה, ואיפה מחכים רכבים בחינם.'},
+  {id:7,en:'Missable unique weapons',he:'נשקים מיוחדים שאפשר לפספס',t:733,intro:'לפני The Cartel Heist ודא שלא עברת על פני הנשקים האלה. אם ממשיכים בלעדיהם, הם אבדו.'},
+  {id:8,en:'Permanent stat buffs',he:'שדרוגים קבועים לדמויות',t:792,intro:'שני שדרוגים שנשארים לתמיד: עוד חיים מקסימליים ועוד סיבולת.'}
+];
+
+/* kind: miss = gone after chapter 3 · now = worth doing while you are here · must = do it first */
+const TIPS=[
+ {id:1,s:1,kind:'must',t:62,title:'קודם כול: שמירה ידנית, פעמיים',
+  body:'המשימה האחרונה בפרק 3 היא The Cartel Heist, והיא מחכה פתוחה על המפה. ברגע שמתחילים אותה, הפרק נגמר: אין דרך חזרה, והדירה ב-Vice City נעלמת לתמיד. במשחק אין חזרה על משימות ואין בחירת פרק.',
+  steps:['פתח את תפריט ההשהיה ובחר Game.','בתחילת פרק 3 שמור שמירה ידנית במשבצת משלה.','לפני שמתחילים את The Cartel Heist, שמור עוד שמירה במשבצת נפרדת.'],
+  imgs:[[935,'מסך השמירה הידנית']]},
+
+ {id:2,s:2,kind:'miss',t:98,title:'שני הספרים שבדירה',
+  body:'הסרטון ממליץ: אם לוקחים דבר אחד בלבד מפרק 3, שיהיה זה. בדירה יש שני ספרים שנחשבים לאוסף של 27 ספרים, מגזינים וקומיקס. אפשר למצוא עותקים גם במקומות אחרים, אבל כאן הם מחכים לך מוכנים.',
+  steps:['בחדר הוורוד, ליד המדף: Passion BC','על שולחן הסלון: Two Pricks In The Bush'],
+  imgs:[[1085,'בחדר הוורוד: Passion BC'],[1110,'על שולחן הסלון: Two Pricks In The Bush']]},
+
+ {id:3,s:2,kind:'miss',t:111,title:'מוסך סודי בחינם ו-Pfister Growler ורוד',
+  body:'שלושה רמזים בדירה מובילים לסיסמה של הלפטופ של ונסה, ושם מחכה קוד למוסך נעול ממש מעבר לפינה.',
+  steps:['במטבח ובסלון: בדוק את התמונה הממוסגרת של הכלב. הרמז הראשון: <span class="code">MUFFINS</span>','בחדר השינה: הרם את הפנקס שעל השידה. יש בו ציור של כלב מלכה. הרמז השני: <span class="code">QUEEN</span>','הפוך את הפנקס. מאחור כתוב המספר <span class="code">15</span>','בלפטופ של ונסה בחדר השינה, הקלד את הסיסמה <span class="code">MUFFINS QUEEN 15</span> בעזרת החיצים (D-pad), לפי מה שמופיע על המסך.','עבור עם R1 (ב-Xbox: RB) ללשונית ההודעות, ופתח את השיחה מ-Unknown. מוזכרות בה מתנה מוסתרת ומחסן עם הקוד <span class="code">92665</span>','לך למוסך הקטן מעבר לפינה מהדירה (Del Rio Boulevard Garage במפה). ליד הדלת שבסמטה מצויר פפיון ורוד. הקלד <span class="code">92665</span>'],
+  note:'אי אפשר לדלג על הלפטופ: בלי ההודעה, הקוד בדלת לא עובד.',
+  reward:'<b>מה מקבלים:</b> Pfister Growler ורוד, רשום על שמך לתמיד, והמוסך נשאר שלך. אפשר למכור את המכונית (בסרטון: 14,750$) ועדיין להישאר עם מקום חניה נוסף בחינם.',
+  imgs:[[1230,'רמז 1: התמונה של הכלב MUFFINS'],[1305,'רמז 2: הציור של הכלב המלכה'],[1350,'רמז 3: המספר מאחורי הפנקס'],[1530,'ההודעה עם הקוד בלפטופ'],[1620,'המוסך במפה: Del Rio Boulevard Garage'],[1695,'הקלדת הקוד ליד הדלת'],[1755,'ה-Growler הוורוד במוסך']]},
+
+ {id:4,s:3,kind:'now',t:195,title:'ג׳ייסון איבד את כל הכושר: לחדר הכושר',
+  body:'אחרי כל מה שעבר על ג׳ייסון בפרק 2, כל השיפורים בכושר שלו נמחקו. בלי אימונים יש לו מעט חיים וסיבולת נמוכה מאוד, וזה פוגע בו בקרבות. בדירה של פרק 3 אין מכשירי כושר בחינם, כמו שהיו בבתים הקודמים.',
+  steps:['ברגע שאפשר להסתובב חופשי, סע ל-Dynamix Fitness, כחצי מייל צפונית לדירה.','קנה מנוי חד-פעמי (על המסך: 600$).','משקולות מעלות את החיים המקסימליים.','האופניים בחדר האחורי מעלים את הסיבולת.'],
+  imgs:[[2025,'מדי החיים והסיבולת'],[2190,'חדר הכושר במפה'],[2250,'אימון משקולות']]},
+
+ {id:5,s:3,kind:'now',t:229,title:'שדרוג ל-Scooter Bros Premium',
+  body:'כבר מוציאים כסף על נוחות? זה זמן טוב לשדרג ל-Scooter Bros Premium, אם עוד לא עשית את זה. השדרוג נותן שלוש הקפצות ביום בחינם של כל רכב רשום שלך (על המסך: 12,500$).',
+  imgs:[[2340,'השדרוג ל-Premium באפליקציה']]},
+
+ {id:6,s:3,kind:'now',t:241,title:'מביאים את בן הזוג לחדר הכושר',
+  body:'טיפ שחוסך זמן ורוב השחקנים יפספסו: אם ג׳ייסון ולוסיה מבלים יחד ואחד מהם מתחיל אימון, השני מתאמן אוטומטית לידו. כך שניהם ממלאים את יעדי האימון בביקור אחד.',
+  imgs:[[2520,'נכנסים יחד לחדר הכושר'],[2580,'שניהם על האופניים']]},
+
+ {id:7,s:3,kind:'now',t:253,title:'שים לב: מערכת היחסים דועכת',
+  body:'בפרק 3 יש הרבה משימות שג׳ייסון ולוסיה עושים לחוד. מי שמבלה שעות בסיור ובמשימות לבד בלי לבלות יחד, יראה את מערכת היחסים צונחת, לפעמים בלי לשים לב. המצב של מערכת היחסים משפיע על תוצאות בהמשך הסיפור.',
+  steps:['אימונים זוגיים בחדר הכושר.','הודעות לבן הזוג בטלפון.','לקחת את בן הזוג איתך לשודים.'],
+  imgs:[[2745,'ההודעה שמערכת היחסים ירדה'],[2760,'לב שבור: מערכת היחסים בירידה']]},
+
+ {id:8,s:4,kind:'miss',t:301,title:'הפסל הגנוב ו-Halifax',
+  body:'מוקדם בפרק 3 משימה בדירה שולחת אותך לחנות עתיקות, כדי להעריך את הפסל הגנוב. שם פוגשים את Benedict Halifax.',
+  steps:['בפגישה הראשונה, הפקד אצלו את הפסל (Trust). כך השרשרת מתחילה כמו שצריך, ומקבלים גם שעון.','לא סמכת עליו? הוא יפנה אליך שוב אחרי כמה ימים, ואז אתה מחליט אם להיפגש.','בשלב מסוים אחת הדמויות תגיד שצריך לבדוק מה עם Halifax. התקשר אליו כמה פעמים: הוא לא יענה, אבל זה מפעיל את חלק 2.','בחלק 2, במוטל, בחר שוב לסמוך עליו (Trust Halifax).','אחרי כמה ימים נפתח חלק 3, הסיום.'],
+  note:'סיים את חלק 3 לפני The Cartel Heist, אחרת הפרסים נעלמים.',
+  reward:'<b>מה מקבלים:</b> השעון מחלק 1 (Crowex Octane), ובסוף חלק 3 מחסן עם כ-3,000$ במזומן, תכשיטים, ואת המכונית המיוחדת Vapid ’32 Hustler Hot Rod.',
+  imgs:[[3120,'הפגישה עם Halifax'],[3195,'השעון Crowex Octane'],[3405,'במוטל: Trust Halifax'],[3630,'ה-Hot Rod מהמחסן']]},
+
+ {id:9,s:4,kind:'miss',t:365,title:'מרוצי הרחוב של Yago (ג׳ייסון בלבד)',
+  body:'אחרי משימת הפתיחה עם Dre’Quan ב-Jack of Hearts, נפתחים מרוצי רחוב לג׳ייסון. במשחק יש הרבה פעילויות מרוצים, אבל רק זו קשורה לפרס שאפשר לפספס.',
+  steps:['לך לסימוני מרוצי הרחוב במפה.','עשה את המרוץ נגד Yago ואת כל המשימות שבאות אחריו, לפני שפרק 3 נגמר.','גם בלי מקום ראשון, השרשרת ממשיכה.'],
+  spoil:'בסוף הסיפור של Yago יש בחירה גדולה: הצל את החיים שלו. כך הפרופיל הפלילי שלך לא נפגע, ועדיין מקבלים את הפרס.',
+  reward:'<b>מה מקבלים:</b> המכונית שלו, Elegy מותאמת עם עיצוב ייחודי, ניטרו מותקן ושדרוגים גדולים.',
+  imgs:[[3720,'מרוץ רחוב במפה'],[3735,'המרוץ נגד Yago'],[4035,'ה-Elegy של Yago']]},
+
+ {id:10,s:4,kind:'now',t:413,title:'תאונת המשאית של Sahara',
+  body:'מפגש אקראי ששווה לחפש בזמן נסיעה ב-Vice City: תאונה של משאית משלוחים של Sahara, עם מכונית בוערת.',
+  steps:['עצור והוצא את הנהג מהמכונית הבוערת.','כשהוא מבקש שתתמוך בתביעת הביטוח המפוקפקת שלו, בחר Accept Bribe.','חכה לשיחת הטלפון שלו, דבר איתו שוב ובחר Blackmail (ולא Good Luck).','אחרי כמה ימים במשחק הוא יעביר 18,750$ לחשבון BuckMe שלך.','כשהוא שולח הודעה ושואל אם אתם מסודרים, ענה Probably. המילה הזו מפעילה עוד 18,750$.'],
+  reward:'<b>מה מקבלים:</b> 37,500$ בסך הכול, על שתי דקות עבודה.',
+  imgs:[[4185,'התאונה עם המכונית הבוערת'],[4395,'ההודעה מהנהג']]},
+
+ {id:11,s:5,kind:'now',t:452,title:'מפסיקים למכור ל-Dunk',
+  body:'אחת הטעויות הכי יקרות בפרק 3: לנסוע עד Dunk ב-Port Gellhorn כדי למכור שלל. הוא משלם מעט מאוד על סמים, תכשיטים ושטרות מסומנים. מי שמתקדם מהר במשימות המועדון של Boobie ו-Dre’Quan, פותח שני קונים ב-Vice City שמשלמים הרבה יותר.',
+  steps:['אצל Tyrone: משלם הכי טוב על סמים. ליד הדירה שלו אנשים אוהבים להתחיל מכות, אז שמור על הגב. חנה ממש בחוץ ומכור ישר מתא המטען, בלי לסחוב תיקים במדרגות.','אצל Yasmani (בחנות הסיגריות): משלם הכי טוב על תכשיטים ושטרות מסומנים. חנה ליד הכניסה, לך לחדר האחורי, ומכור ישר מהרכב.'],
+  imgs:[[4590,'אצל Dunk: מחירים נמוכים'],[4665,'אצל Yasmani: גבוה על תכשיטים ושטרות'],[4710,'אצל Tyrone: גבוה על סמים']]},
+
+ {id:12,s:5,kind:'now',t:497,title:'פורצים דלתות בשקט עם Snap Gun',
+  body:'תן עדיפות לשתי עבודות שוד התכשיטים הראשונות של Yasmani, כי הן פותחות את ה-Snap Gun. זה כלי לפריצת מנעולים שפותח דלתות נעולות בשקט, בלי להפעיל אזעקה. הוא מקל על שוד חנויות, על בונוסים של התגנבות ועל בניית פרופיל של פושע מקצועי.',
+  imgs:[[5085,'פריצת דלת עם ה-Snap Gun'],[8715,'ה-Snap Gun ביד']]},
+
+ {id:13,s:5,kind:'now',t:513,title:'המשימה Credit Check פותחת את ה-Dye Pack Jammer',
+  body:'התקדם בסיפור של Raul עד המשימה Credit Check, שנגמרת בקרב יריות גדול על סירות. היא פותחת שני שדרוגים בבת אחת. הראשון הוא ה-Dye Pack Jammer: הוא מונע מחבילות הצבע להתפוצץ על הכסף המסומן כששודדים בנקים, חנויות הלוואות וכספומטים. השדרוג השני מופיע בטיפ 15.',
+  imgs:[[5205,'הקרב על הסירות ב-Credit Check'],[5265,'לוקחים את ה-Dye Pack Jammer']]},
+
+ {id:14,s:5,kind:'now',t:523,title:'הטריק של הכספומט',
+  body:'משלבים את ה-Dye Pack Jammer עם טנדר עם כננת, ועם ההודעות היומיות של Yasmani על כספומטים מוגדלים, ששוות בין 10,000$ ל-13,000$.',
+  steps:['תולשים את הכספומט מהקיר עם הכננת.','זורקים עליו Sticky Bomb. אצל Yasmani בחדר האחורי יש פצצות דביקות בחינם, בלי הגבלה.','מפוצצים, ואוספים מהר את מחסניות הכסף.'],
+  imgs:[[5385,'ההודעה מ-Yasmani'],[5415,'תולשים את הכספומט עם הכננת'],[5535,'אוספים את מחסניות הכסף']]},
+
+ {id:15,s:5,kind:'now',t:553,title:'חשבון BuckMe Gold עד 500,000$',
+  body:'השדרוג השני מ-Credit Check. כבר הגעת ל-100,000$ בחיסכון המשפחתי ותהית למה חשבון העו"ש עדיין נעצר על 100,000$? סיום Credit Check מעניק סטטוס Gold.',
+  reward:'<b>מה מקבלים:</b> תקרת החשבון עולה ל-500,000$, ויש 20% הנחה על מוסכים דרך Vice City Real Estate.',
+  imgs:[[5580,'החשבון ב-BuckMe'],[5685,'ההודעה על חשבון Gold'],[5700,'ההנחה של 20% על מוסכים']]},
+
+ {id:16,s:5,kind:'now',t:572,title:'חותכים מכולות עם ה-Cut-Off Tool',
+  body:'באמצע פרק 3 לוסיה מקבלת את כלי החיתוך במשימה Meet the Headers. מאז שתי הדמויות יכולות לחתוך מכולות משלוח צהובות של Scoop בכל המפה.',
+  steps:['אל תדלג על המכולה שמוצגת בסרטון: יש בה מכונית שרירים ייחודית משנות ה-60, ששווה כ-11,000$.','ברציף של Port Vice City: הגע מהמים שבצפון, כך עוקפים את השמירה בכביש.','חתוך את המכולה הצהובה העליונה: בתוכה מקלע Mercenary LMG 6, שנשאר לתמיד.','מכולה נוספת בקצה השמאלי של המגרש: בתוכה אקדח תופי (בסרטון: Cargo H&L 38).'],
+  imgs:[[5805,'חיתוך מכולה'],[5880,'מכונית השרירים מהמכולה'],[5970,'מגיעים לרציף מהמים'],[6015,'ה-LMG מהמכולה']]},
+
+ {id:17,s:6,kind:'now',t:610,title:'מכירת רכבים ל-Randy וה-Key Cloner',
+  body:'גניבת רכבים משתנה לגמרי בפרק 3, ברגע שפוגשים את Randy ופותחים את ה-Key Cloner.',
+  steps:['Randy עוד לא התקשר? נסה למכור לו רכב אחד, כדי לדחוף את זה.','כשהמשימה שלו מופיעה ב-Vice Beach (Steal the Zorrusso for Randy), מתקינים בטלפון תוסף Key Cloner וגונבים Zorrusso אדום.','מאז אפשר לפתוח רכבים בלי מפתח, ולרשום על שמך רכבים עם Tracker רגיל בלי להפעיל אזעקה.'],
+  note:'לשמור לעצמך רכבים עם Tracker מתקדם אפשר רק מפרק 4.',
+  imgs:[[6240,'המשימה של Randy'],[6255,'התקנת התוסף בטלפון'],[6330,'שכפול המפתח של ה-Zorrusso']]},
+
+ {id:18,s:6,kind:'now',t:639,title:'הטריק של Randy: 45,000$ ממשימה אחת',
+  body:'לפני שנוסעים ממשימת ה-Zorrusso: ממש לידו חונה עוד רכב יקר, ה-Hellfire.',
+  steps:['שים את בן הזוג ב-Zorrusso. כך ה-Tracker המתקדם נשאר שקט, והוא נוסע אחריך.','אתה נוהג ב-Hellfire אל Randy.','השאר את ה-Hellfire בחוץ, ומכור קודם את ה-Zorrusso: מעל 31,000$ עם בונוס על מצב מושלם.','אחר כך הכנס את ה-Hellfire: עוד כ-14,000$.'],
+  reward:'<b>מה מקבלים:</b> מעל 45,000$ ממשימה אחת.',
+  imgs:[[6510,'ה-Hellfire שחונה ליד'],[6675,'מביאים את ה-Hellfire ל-Randy']]},
+
+ {id:19,s:6,kind:'now',t:675,title:'נוהגים נקי, מקבלים בונוס',
+  body:'בכל הרכבים מרשימת המשאלות של Randy, סע בזהירות. רכב שמגיע במצב מושלם מקבל בונוס מצב גדול. רכב פגוע מפסיד את הבונוס לגמרי.',
+  imgs:[[6825,'בונוס על רכב שהגיע שלם']]},
+
+ {id:20,s:6,kind:'now',t:683,title:'ציור הקיר 1010: Grotti Cheetah ומוסך נוסף',
+  body:'בדוק את אפליקציית Snapmatic באופן קבוע, והשלם את משימת החקירה של ציור הקיר 1010.',
+  reward:'<b>מה מקבלים:</b> Grotti Cheetah נדירה, ועוד מקום מוסך קבוע בחינם.',
+  imgs:[[6930,'צילום ציור הקיר מלמעלה'],[7005,'ה-Grotti Cheetah']]},
+
+ {id:21,s:6,kind:'now',t:704,title:'מכונית על בחינם: Progen Emerus',
+  body:'במתחם שמופיע בסרטון מחכה מכונית העל Progen Emerus, עם ניטרו ובלי Tracker. אפשר לשמור אותה, או לנסוע 10 שניות ל-Pay ’n’ Spray ולמכור אותה ב-30,000$.',
+  note:'זה אותו מתחם של טיפ 26 (Chatfield Storage). כשאתה שם, אל תשכח את האקדח שבמגדל.',
+  imgs:[[7065,'המיקום במפה'],[7125,'ה-Emerus ליד המכולה']]},
+
+ {id:22,s:6,kind:'now',t:717,title:'רכב ונשק בבית אחד: Pegassi Toros ו-Chromium SMG',
+  body:'בבית שמופיע בסרטון חונה בחצר Pegassi Toros מהירה ומותאמת, עם שישה מקומות לתיקי שלל בתא המטען. היכנס גם לחדר השינה: שם מחכה Chromium SMG, נשק אוטומטי עם משתיק שנכנס למשבצת של הנשק הקטן.',
+  imgs:[[7215,'ה-Toros בחצר'],[7305,'ה-SMG בחדר השינה']]},
+
+ {id:23,s:7,kind:'miss',t:741,title:'אקדח זהב חרוט',
+  body:'נמצא במשימת הכנה לשוד בפרק 3, שבה מצלמים עם איש קרטל.',
+  spoil:'באמצע המשימה פורץ פתאום קרב. ברגע שהיריות מתחילות, הסתובב, חזור לחדר הצילום והרם מהרצפה את אקדח הזהב החרוט (על המסך: Monty’s 1922 Pistol). אם ממשיכים בלעדיו, הוא אבד.',
+  imgs:[[7515,'האקדח על הרצפה'],[7560,'אקדח הזהב ביד']]},
+
+ {id:24,s:7,kind:'miss',t:757,title:'אקדח Deagle מותאם בתרגול הכספת',
+  body:'במשימת התרגול של פיצוח כספת (Steal a Practice Safe), חבר את החוטים האדום והלבן בצורה נקייה, כדי לנטרל את מנגנון ההגנה ולפתוח את הכספת. אי אפשר לחזור ל-Deagle הזה בפרק 4.',
+  imgs:[[7575,'המשימה במפה'],[7620,'החוטים האדום והלבן']]},
+
+ {id:25,s:7,kind:'miss',t:768,title:'המחבט מהקליפ של Dre’Quan',
+  body:'בצילומי הקליפ של Dre’Quan עם לוסיה (Shoot the Music Video), אחרי שמנפצים את המכונית, תרים את המחבט לפני שנוסעים.',
+  imgs:[[7695,'המשימה במפה'],[7740,'ניפוץ המכונית בקליפ']]},
+
+ {id:26,s:7,kind:'miss',t:778,title:'אקדח עם משתיק ב-Chatfield Storage',
+  body:'כשמגיעים ל-Chatfield Storage and Logistics באי Waxman בשביל ה-Purple Drank Emerus (טיפ 21), טפס לקומה השנייה של המגדל המרכזי. ממש ליד הכספת הנעולה מחכה אקדח עם משתיק.',
+  reward:'<b>רוצה לפתוח גם את הכספת?</b> הקוד: <span class="code">5800</span>',
+  imgs:[[7860,'החדר בקומה השנייה'],[7890,'הקלדת הקוד בכספת']]},
+
+ {id:27,s:8,kind:'now',t:793,title:'בונוס קבוע לחיים המקסימליים',
+  body:'במחוז Mariana, צפונית ל-Watson Bay: חסל את האויבים, וקח את הסם שבמעבדה. מאחור יש גם רובה ציד חזק עם כוונת.',
+  note:'הבונוס חל רק על הדמות שלוקחת אותו. תחליט מי צריך אותו יותר: ג׳ייסון או לוסיה.',
+  imgs:[[7980,'המיקום במחוז Mariana'],[8040,'הסם במעבדה'],[8085,'רובה הציד מאחור']]},
+
+ {id:28,s:8,kind:'now',t:820,title:'בונוס קבוע לסיבולת: המשימה של Dr. Merle',
+  body:'סרוק עם הטלפון את הפלייר Stop, Don’t Flush בשירותים שמופיעים בסרטון. עקוב אחרי שרשרת המשימות של Dr. Merle עד מתקן טיהור השפכים ב-Hamlet, והיכנס בעצמך לתא: הסיבולת המקסימלית עולה לתמיד.',
+  note:'עוד שדרוגים קבועים (ה-Satan Boss ב-Port Gellhorn והחטיפה של החייזרים מפרק 2) מופיעים בסרטון נפרד של הערוץ על המשימות הסודיות.',
+  imgs:[[8235,'הפלייר בשירותים'],[8325,'הסיבולת המקסימלית עלתה']]}
+];
+
+/* the video's closing 5-point checklist, each point tied to the tips it covers */
+const FINAL=[
+  {he:'שמירה ידנית במשבצת נפרדת, בתחילת הפרק ובסופו',ids:[1]},
+  {he:'הלפטופ של ונסה: המוסך בחינם וה-Growler הוורוד, ושני הספרים שבדירה',ids:[2,3]},
+  {he:'לסיים את משימות הצד של Halifax ו-Yago',ids:[8,9]},
+  {he:'לפתוח Snap Gun, Key Cloner, Dye Pack Jammer, Cut-Off Tool ו-BuckMe Gold',ids:[12,17,13,16,15]},
+  {he:'לאסוף את כל הנשקים המיוחדים והשדרוגים הקבועים',ids:[23,24,25,26,27,28]}
+];
+
+const KIND={miss:'נעלם אחרי פרק 3',now:'כדאי לעשות עכשיו',must:'לעשות ראשון'};
+const KEY='gta6-ch3-done';
+let done=new Set();
+try{done=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify([...done]))}catch(e){}}
+
+let fMode='all',fQ='';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const money=s=>String(s).replace(/(\d[\d,]*)\$/g,'<span class="en">$$$1</span>');
+const strip=s=>String(s).replace(/<[^>]+>/g,' ');
+const mmss=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+const textOf=x=>strip([x.title,x.body,(x.steps||[]).join(' '),x.note||'',x.reward||'',x.spoil||'',x.imgs.map(i=>i[1]).join(' ')].join(' ')).toLowerCase();
+
+function visible(x){
+  if(fMode==='miss'&&x.kind!=='miss')return false;
+  if(fMode==='todo'&&done.has(x.id))return false;
+  if(fQ&&!textOf(x).includes(fQ))return false;
+  return true;
+}
+
+function card(x){
+  const d=done.has(x.id),first=x.imgs[0];
+  const thumbs=x.imgs.length>1?`<div class="thumbs" role="group" aria-label="צילומי מסך לטיפ ${x.id}">${x.imgs.map((im,i)=>`<button type="button" data-tip="${x.id}" data-i="${i}" aria-pressed="${i===0}" aria-label="צילום ${i+1}: ${esc(im[1])}"><img src="${IMG(im[0])}" alt="" loading="lazy"></button>`).join('')}</div>`:'';
+  const steps=x.steps?`<div class="how"><span class="lbl">איך עושים</span><ol class="steps">${x.steps.map(s=>`<li>${money(s)}</li>`).join('')}</ol></div>`:'';
+  const spoil=x.spoil?`<button class="spoil-btn" type="button" data-spoil="${x.id}">יש כאן פרט מהעלילה. לחץ כדי לקרוא</button><p class="tbody spoil-txt" id="sp${x.id}" hidden>${money(x.spoil)}</p>`:'';
+  return `<article class="tip${d?' is-done':''}" id="tip${x.id}">
+    <div class="shot"><img id="main${x.id}" src="${IMG(first[0])}" alt="${esc(first[1])}" loading="lazy" data-open="${x.id}">
+      <span class="cap" id="cap${x.id}"><b>${x.imgs.length>1?'1/'+x.imgs.length:''}</b>${esc(first[1])}</span>${x.imgs.length>1?`<span class="count">${x.imgs.length} צילומים</span>`:''}</div>
+    ${thumbs}
+    <div class="tip-in">
+      <div class="tip-top"><span class="tnum">${String(x.id).padStart(2,'0')}</span><span class="tag ${x.kind}">${KIND[x.kind]}</span></div>
+      <h3>${money(esc(x.title))}</h3>
+      <p class="tbody">${money(x.body)}</p>
+      ${steps}${spoil}
+      ${x.note?`<p class="tnote">${money(x.note)}</p>`:''}
+      ${x.reward?`<p class="reward">${money(x.reward)}</p>`:''}
+      <div class="tactions">
+        <button class="try" type="button" data-done="${x.id}" aria-pressed="${d}"><span class="box"></span>${d?'עשיתי':'סמן שעשיתי'}</button>
+        <a class="yt" href="${VIDEO}?t=${x.t}" target="_blank" rel="noopener">לרגע בסרטון ${mmss(x.t)} ↗</a>
+      </div>
+    </div>
+  </article>`;
+}
+
+function renderSections(){
+  let out='';
+  SECTIONS.forEach(s=>{
+    const list=TIPS.filter(x=>x.s===s.id&&visible(x));
+    if(!list.length)return;
+    out+=`<section class="chapter" id="s${s.id}"><div class="wrap">
+      <div class="ch-head"><span class="ch-num">${String(s.id).padStart(2,'0')}</span><div><div class="over">${esc(s.en)}</div><h2>${esc(s.he)} <span class="cnt">· ${list.length} טיפים</span></h2><p>${money(esc(s.intro))} <a class="yt" href="${VIDEO}?t=${s.t}" target="_blank" rel="noopener">לחלק בסרטון ${mmss(s.t)} ↗</a></p></div></div>
+      <div class="grid">${list.map(card).join('')}</div></div></section>`;
+  });
+  document.getElementById('sections').innerHTML=out||`<div class="wrap empty"><p>אין טיפים שמתאימים לסינון.</p><button class="btn" type="button" id="clearF">הצג את כל הטיפים</button></div>`;
+}
+
+function renderProgress(){
+  const n=TIPS.filter(x=>done.has(x.id)).length,total=TIPS.length;
+  const missLeft=TIPS.filter(x=>x.kind==='miss'&&!done.has(x.id)).length;
+  document.getElementById('mDone').textContent=n;
+  document.getElementById('mTotal').textContent=total;
+  document.getElementById('mOk').textContent=n;
+  document.getElementById('mMiss').textContent=missLeft;
+  document.getElementById('mBar').style.width=(n/total*100)+'%';
+  document.getElementById('progText').textContent=n+' / '+total+' בוצעו';
+  document.getElementById('progBar').style.width=(n/total*100)+'%';
+  document.getElementById('secProg').innerHTML=SECTIONS.map(s=>{
+    const all=TIPS.filter(x=>x.s===s.id),k=all.filter(x=>done.has(x.id)).length;
+    return `<a class="sp${k===all.length?' full':''}" href="#s${s.id}"><span>${s.id}. ${esc(s.he)}</span><span class="tr"><i style="width:${k/all.length*100}%"></i></span><span class="ct">${k}/${all.length}</span></a>`;
+  }).join('');
+  document.getElementById('finalList').innerHTML=FINAL.map(f=>{
+    const ok=f.ids.every(i=>done.has(i));
+    return `<li class="${ok?'ok':''}"><div><b>${esc(f.he)}</b><small>${f.ids.map(i=>`<a href="#tip${i}" data-jump="${i}">טיפ ${i}</a>`).join('')}</small></div></li>`;
+  }).join('');
+}
+
+function renderAll(){renderSections();renderProgress()}
+
+function setMode(m){
+  fMode=m;
+  document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===m)));
+  renderSections();
+}
+
+/* gallery + lightbox */
+const cur={};
+function showShot(id,i){
+  const x=TIPS.find(t=>t.id===id),im=x.imgs[i];cur[id]=i;
+  const main=document.getElementById('main'+id);
+  main.src=IMG(im[0]);main.alt=im[1];
+  document.getElementById('cap'+id).innerHTML=`<b>${i+1}/${x.imgs.length}</b>${esc(im[1])}`;
+  document.querySelectorAll(`.thumbs button[data-tip="${id}"]`).forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.i===i)));
+}
+let lbTip=null,lbI=0,lastFocus=null;
+function openLb(id,i){
+  lbTip=TIPS.find(t=>t.id===id);lbI=i;lastFocus=document.activeElement;
+  drawLb();document.getElementById('lb').classList.add('open');document.getElementById('lbClose').focus();
+}
+function drawLb(){
+  const im=lbTip.imgs[lbI];
+  document.getElementById('lbImg').src=IMG(im[0]);document.getElementById('lbImg').alt=im[1];
+  document.getElementById('lbCap').innerHTML=money(esc(`טיפ ${lbTip.id} · ${lbTip.title} · ${im[1]}${lbTip.imgs.length>1?` (${lbI+1}/${lbTip.imgs.length})`:''}`));
+  const multi=lbTip.imgs.length>1;
+  document.getElementById('lbPrev').hidden=!multi;document.getElementById('lbNext').hidden=!multi;
+}
+function stepLb(d){lbI=(lbI+d+lbTip.imgs.length)%lbTip.imgs.length;drawLb();showShot(lbTip.id,lbI)}
+function closeLb(){document.getElementById('lb').classList.remove('open');if(lastFocus)lastFocus.focus()}
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,img[data-open],a[data-jump]');if(!t)return;
+  if(t.dataset.jump){
+    const id=+t.dataset.jump;
+    if(!document.getElementById('tip'+id)){fQ='';document.getElementById('q').value='';setMode('all')}
+    e.preventDefault();const el=document.getElementById('tip'+id);
+    el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');return;
+  }
+  if(t.dataset.open){const id=+t.dataset.open;openLb(id,cur[id]||0);return}
+  if(t.dataset.tip){showShot(+t.dataset.tip,+t.dataset.i);return}
+  if(t.dataset.f){setMode(t.dataset.f);return}
+  if(t.dataset.spoil){t.hidden=true;const p=document.getElementById('sp'+t.dataset.spoil);p.hidden=false;return}
+  if(t.dataset.done){
+    const id=+t.dataset.done;done.has(id)?done.delete(id):done.add(id);save();
+    const card=document.getElementById('tip'+id),d=done.has(id);
+    card.classList.toggle('is-done',d);t.setAttribute('aria-pressed',String(d));t.lastChild.textContent=d?'עשיתי':'סמן שעשיתי';
+    renderProgress();
+    if(fMode==='todo'&&d)setTimeout(renderSections,450);
+    return;
+  }
+  if(t.id==='missBtn'){setMode('miss');document.querySelector('.filters').scrollIntoView({behavior:'smooth'});return}
+  if(t.id==='clearF'){fQ='';document.getElementById('q').value='';setMode('all');return}
+  if(t.id==='lbClose'){closeLb();return}
+  if(t.id==='lbPrev'){stepLb(-1);return}
+  if(t.id==='lbNext'){stepLb(1);return}
+  if(t.id==='resetBtn'){
+    if(!done.size)return;
+    if(confirm('למחוק את כל הסימונים של "עשיתי" בעמוד הזה? אי אפשר לבטל את זה.')){done=new Set();save();renderAll()}
+    return;
+  }
+  if(t.id==='themeBtn'){
+    const light=document.documentElement.getAttribute('data-theme')!=='light';
+    if(light)document.documentElement.setAttribute('data-theme','light');else document.documentElement.removeAttribute('data-theme');
+    try{localStorage.setItem('gta6-theme',light?'light':'dark')}catch(e){}
+    document.querySelector('meta[name="theme-color"]').content=light?'#f5f1ea':'#0a0910';
+  }
+});
+document.getElementById('lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLb()});
+document.addEventListener('keydown',e=>{
+  if(!document.getElementById('lb').classList.contains('open'))return;
+  if(e.key==='Escape')closeLb();
+  /* RTL page: the left arrow moves forward */
+  if(e.key==='ArrowLeft')stepLb(1);
+  if(e.key==='ArrowRight')stepLb(-1);
+});
+document.getElementById('q').addEventListener('input',e=>{fQ=e.target.value.trim().toLowerCase();renderSections()});
+if(document.documentElement.getAttribute('data-theme')==='light')document.querySelector('meta[name="theme-color"]').content='#f5f1ea';
+renderAll();
+</script>
+</body>
+</html>
